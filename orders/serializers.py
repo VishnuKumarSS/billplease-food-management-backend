@@ -38,6 +38,7 @@ class AddCartItemSerializer(serializers.ModelSerializer):
 
 class OrderItemSerializer(serializers.ModelSerializer):
     food_item = serializers.PrimaryKeyRelatedField(queryset=FoodItem.objects.all())
+    quantity = serializers.IntegerField(min_value=1)  # a negative order would add stock and make a negative bill
     price = serializers.SerializerMethodField() # Gets the food_item price from get_price method.
     food_name = serializers.SerializerMethodField() # Gets the food_item name from get_food_name method.
     class Meta:

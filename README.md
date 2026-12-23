@@ -54,20 +54,29 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-#### 3. Run and Load migrations:
+#### 3. Create the .env file:
+
+```bash
+cp .env.example .env
+
+# Make a secret key, and paste it into .env as SECRET_KEY. Fill in the database details too.
+python -c "import secrets; print(secrets.token_urlsafe(50))"
+```
+
+#### 4. Run and Load migrations:
 
 ```bash
 python manage.py makemigrations
 python manage.py migrate
 ```
 
-#### 4. Start the development server:
+#### 5. Start the development server:
 
 ```bash
 python manage.py runserver
 ```
 
-#### 5. EMAIL SMTP server config
+#### 6. EMAIL SMTP server config
 
 Generate the App password in the Google account, and replace the email and 12 digit app password for the below key in .env
 ```bash

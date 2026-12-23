@@ -63,7 +63,6 @@ class CustomTokenObtainPairSerializer(TokenObtainPairSerializer):
     def validate(self, attrs):
         email = attrs.get('email')
         password = attrs.get('password')
-        print('Validation Attibutes:', attrs)
         
         if not email or not password:
             raise serializers.ValidationError({'error': 'email and password fields are required.'})
@@ -73,8 +72,6 @@ class CustomTokenObtainPairSerializer(TokenObtainPairSerializer):
         if not user:
             raise serializers.ValidationError({'error': 'User not found with the provided credentials.'})
         
-        print("User object:", user.__dict__)
-
         # Validate OTP if email is not verified
         if not user.is_email_verified:
             otp = attrs.get('otp')
