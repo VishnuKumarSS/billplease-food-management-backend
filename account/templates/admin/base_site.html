@@ -1,0 +1,31 @@
+{% extends "admin/base.html" %}
+{% load static %}
+{# The look of Django's admin pages. The account app comes before the admin in INSTALLED_APPS, so this file is used. #}
+
+{% block title %}{% if subtitle %}{{ subtitle }} | {% endif %}{{ title }} | BillPlease{% endblock %}
+
+{# One light look, the same as the website. #}
+{% block dark-mode-vars %}{% endblock %}
+
+{% block extrahead %}
+{{ block.super }}
+<link rel="icon" type="image/svg+xml" href="{% static 'account/icon.svg' %}">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://api.fontshare.com/v2/css?f[]=sentient@1&display=swap">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..700&display=swap">
+{% endblock %}
+
+{% block responsive %}
+{{ block.super }}
+<link rel="stylesheet" href="{% static 'account/admin.css' %}">
+{% endblock %}
+
+{% block branding %}
+<h1 id="site-name"><a href="{% url 'admin:index' %}">
+    <img src="{% static 'account/icon.svg' %}" alt="" width="34" height="34">
+    <span class="name">BillPlease</span>
+</a></h1>
+{% endblock %}
+
+{% block nav-global %}{% endblock %}
