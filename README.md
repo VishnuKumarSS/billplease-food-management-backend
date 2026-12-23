@@ -1,6 +1,13 @@
-# Food Management System
+# BillPlease
 
-> [Client Repository](https://github.com/VishnuKumarSS/Food-Management-System-ReactJS-FE)
+<a href="https://github.com/VishnuKumarSS/billplease-food-management-backend"><img src="docs/images/billplease.png" alt="BillPlease: the menu with dishes, prices and your bill"></a>
+
+<p>
+  <a href="https://github.com/VishnuKumarSS/billplease-food-management-backend"><img src="docs/images/billplease-2.png" width="49%" alt="BillPlease: the Manage menu page with price, stock and number sold"></a>
+  <a href="https://github.com/VishnuKumarSS/billplease-food-management-backend"><img src="docs/images/billplease-3.png" width="49%" alt="BillPlease: your orders, each drawn as a printed bill"></a>
+</p>
+
+> [Client Repository](https://github.com/VishnuKumarSS/billplease-food-management-frontend)
 
 ## Tech Stack
 <code>Python</code>
