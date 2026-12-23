@@ -9,6 +9,31 @@
 
 > [Client Repository](https://github.com/VishnuKumarSS/billplease-food-management-frontend)
 
+## Screenshots
+
+The website that uses this API.
+
+> Menu (left) and cart (right)
+
+<p>
+  <a href="https://github.com/VishnuKumarSS/billplease-food-management-backend"><img src="docs/images/screens/menu.png" width="49%" alt="Menu with dishes, prices, stock and your bill"></a>
+  <a href="https://github.com/VishnuKumarSS/billplease-food-management-backend"><img src="docs/images/screens/cart.png" width="49%" alt="Cart with three dishes, their quantities and the total"></a>
+</p>
+
+> Your orders (left) and every order, for admins (right)
+
+<p>
+  <a href="https://github.com/VishnuKumarSS/billplease-food-management-backend"><img src="docs/images/screens/orders.png" width="49%" alt="Your orders, each drawn as a printed bill"></a>
+  <a href="https://github.com/VishnuKumarSS/billplease-food-management-backend"><img src="docs/images/screens/all-orders.png" width="49%" alt="Every order, with the name of the person who placed it"></a>
+</p>
+
+> Manage menu, for admins (left) and add a dish, for admins (right)
+
+<p>
+  <a href="https://github.com/VishnuKumarSS/billplease-food-management-backend"><img src="docs/images/screens/manage-menu.png" width="49%" alt="Manage menu page with price, stock and number sold"></a>
+  <a href="https://github.com/VishnuKumarSS/billplease-food-management-backend"><img src="docs/images/screens/add-dish.png" width="49%" alt="Empty form for a new dish, with a preview of it on the menu"></a>
+</p>
+
 ## Tech Stack
 <code>Python</code>
 <code>Django</code>
